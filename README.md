@@ -2,6 +2,12 @@
 
 This project explores household power consumption patterns and groups households into usage-based clusters.
 
+## Created by
+
+- Konstantinos Xenoktistakis
+- Dimosthenis Gkitzenas
+- Panos Zachos
+
 ## Project Structure
 
 ```text
